@@ -1,0 +1,20 @@
+POA PRA TI — MODELO 2
+
+Este é um segundo modelo visual do site, com estilo editorial, verde, creme e coral.
+
+Arquivos:
+- index.html: página inicial e filtros.
+- evento-1.html: Vitrine Cultural.
+- evento-2.html: Côa Road Movie.
+- styles.css: identidade visual e responsividade.
+- script.js: menu mobile e filtros.
+- assets/: ilustrações SVG criadas para o projeto.
+
+Para abrir: extraia o ZIP e abra index.html no navegador. Mantenha todos os arquivos e a pasta assets juntos.
+
+Fontes:
+Vitrine Cultural: https://prefeitura.poa.br/smpg/noticias/vitrine-cultural-leva-musica-ao-centro-historico-ate-dezembro
+Côa Road Movie: https://institutoling.org.br/exposicoes/coa-road-movie-exposicao-de-guilherme-dable-e-marcelo-moscheta
+Visite o Instituto Ling: https://institutoling.org.br/visite
+
+As imagens são ilustrações próprias, não cartazes oficiais. Informações consultadas em 27/11/2026.
